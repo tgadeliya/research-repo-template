@@ -1,0 +1,21 @@
+
+
+
+project_name:
+  type: str
+  help: Project name in kebab case format or paper name if project is a paper reimplementation. This project ???
+
+
+module_name:
+  type: str
+  help: Name of the main module in snake case format. This will be used to create the main module folder and the main module file.
+
+
+env:
+  type: str
+  help: What intended envrionment is this project going to be used in? This will determine the dependencies that are installed and the structure of the project.
+  choices:
+    - local (intel macos)
+    - ssh
+    - docker
+
